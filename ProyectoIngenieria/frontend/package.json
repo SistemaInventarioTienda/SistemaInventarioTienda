@@ -56,7 +56,9 @@
     "sonner": "1.7.4",
     "web-vitals": "2.1.4",
     "xlsx": "0.18.5",
-    "zod": "3.23.8"
+    "zod": "3.23.8",
+    "axios": "^1.13.2",
+    "classnames": "^2.5.1"
   },
   "scripts": {
     "start": "react-scripts start",

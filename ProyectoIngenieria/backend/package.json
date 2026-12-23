@@ -34,7 +34,8 @@
     "socket.io": "4.8.1",
     "ulid": "3.0.1",
     "xlsx": "0.18.5",
-    "zod": "3.21.4"
+    "zod": "3.21.4",
+    "uuid": "^8.3.2"
   },
   "devDependencies": {
     "chai": "5.2.0",
