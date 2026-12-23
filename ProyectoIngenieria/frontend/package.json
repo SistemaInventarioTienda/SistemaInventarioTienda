@@ -94,5 +94,10 @@
     "electron": "32.1.2",
     "electron-builder": "25.0.5",
     "wait-on": "8.0.1"
+  },
+  "overrides": {
+    "mysqldump": {
+      "mysql2": "3.9.4"
+    }
   }
 }
