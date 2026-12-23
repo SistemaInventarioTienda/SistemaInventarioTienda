@@ -100,7 +100,8 @@
     "tar": "8.1.12",
     "jsonpath": {
       "underscore": "1.13.8"
-    }
+    },
+    "serialize-javascript": "7.1.6"
   },
   "engines": {
     "node": ">=22"
