@@ -53,6 +53,9 @@
     "sequelize": {
       "uuid": "$uuid"
     },
-    "minimatch": "11.0.22"
+    "minimatch": "11.0.22",
+    "mocha": {
+      "glob": "15.0.10"
+    }
   }
 }
