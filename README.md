@@ -40,9 +40,9 @@ yarn electron-dev
 <h1>
 <p>
     <ul>
-        <li><a href="#">Aaron Matarrita Portuguez</a></li>
+        <li><a href="https://github.com/AaronMatarrita">Aaron Matarrita Portuguez</a></li>
         <li><a href="https://github.com/A-BrionesVargas">Daniel Briones Vargas</a></li>
-        <li><a href="#">Josue Porras Rojas</a></li>
+        <li><a href="https://github.com/JosuePorras">Josue Porras Rojas</a></li>
         <li><a href="https://github.com/YeilerMR">Yeiler Montes Rojas</a></li>
     </ul>
 </p>
