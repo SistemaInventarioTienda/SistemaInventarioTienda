@@ -101,7 +101,10 @@
     "jsonpath": {
       "underscore": "1.13.8"
     },
-    "serialize-javascript": "7.1.6"
+    "serialize-javascript": "7.1.6",
+    "react-scripts": {
+      "resolve-url-loader": "5.0.0"
+    }
   },
   "engines": {
     "node": ">=22"
