@@ -52,6 +52,7 @@
     },
     "sequelize": {
       "uuid": "$uuid"
-    }
+    },
+    "minimatch": "11.0.8"
   }
 }
