@@ -90,7 +90,7 @@
   "devDependencies": {
     "concurrently": "9.1.2",
     "cross-env": "7.0.3",
-    "electron": "32.1.2",
+    "electron": "45.8.2",
     "electron-builder": "26.18.0",
     "wait-on": "8.0.1"
   },
